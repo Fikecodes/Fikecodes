@@ -1,8 +1,6 @@
-👋 Hi, I'm Fikadu Indrias
+
 
 Full-Stack Developer || Building Web Applications
-
----
 
  💫 About Me:
 
