@@ -45,12 +45,17 @@ Recent work includes:
 
 ## 📊 GitHub Stats:
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Fikecodes&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fikecodes&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## 🚀 Featured Projects:
 
----
+| Project | Description | Tech |
+|---|---|---|
+| [**fikadu-portfolio**](https://github.com/Fikecodes/fikadu-portifolio) | Modern, responsive personal portfolio | React, Vite, Tailwind CSS |
+| [**school-portal**](https://github.com/Fikecodes/school-portal) | Digital student registration platform | HTML, CSS, JavaScript |
+| [**smart_supermarket_management_system**](https://github.com/Fikecodes/smart_supermarket_management_system) | Supermarket management system | Node.js, MySQL |
+| [**elshaday-web**](https://github.com/Fikecodes/elshaday-web) | Responsive business website | Laravel Blade |
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Fikecodes&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ## 🎯 Currently
 
