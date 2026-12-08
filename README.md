@@ -39,7 +39,7 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
 
 ---
 
-## 🚀 Featured Projects:
+🚀 Featured Projects:
 
 | Project | Description | Tech |
 |---|---|---|
@@ -49,7 +49,7 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
 | [**elshaday-web**](https://github.com/Fikecodes/elshaday-web) | Elshaday association website | MySQL, JavaScript, TypeScript, Node.js, NestJS |
 
 ---
-## 📊 GitHub Stats:
+📊 GitHub Stats:
 
 <p align="center">
   <img height="180" src="https://raw.githubusercontent.com/Fikecodes/Fikecodes/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
@@ -59,7 +59,7 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
   <img src="https://streak-stats.demolab.com?user=Fikecodes&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 ---
-## 🎯 Currently
+🎯 Currently
 
 - 🔨 Building full-stack apps with React, NestJS, Laravel and Supabase
 - 📚 Learning more about system design and Python
