@@ -70,10 +70,6 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
   <img src="https://streak-stats.demolab.com?user=Fikecodes&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 ---
-## 🏅 Badges:
-
-<!-- my-badges start -->
-<!-- my-badges end -->
 ## 🎯 Currently
 
 - 🔨 Building full-stack apps with React, NestJS, Laravel and Supabase
