@@ -61,7 +61,7 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
 ---
 🎯 Currently
 
-- 🔨 Building full-stack apps with React, NestJS, Laravel and Supabase
+- 🔨 Building full-stack apps with React, NestJS, Node.JS, Express.JS and Supabase
 - 📚 Learning more about system design and Python
 - 🤝 Open to collaborations and freelance projects
 - 📫 Reach me at **fikaduindrias@gmail.com**
