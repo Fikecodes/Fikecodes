@@ -1,6 +1,6 @@
 I'm Fikadu Indrias
 
-Full-Stack Developer || Building Web Applications
+Full-Stack Developer || Building Web Applications || ML
 
 ---
 
