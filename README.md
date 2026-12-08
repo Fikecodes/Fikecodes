@@ -2,7 +2,7 @@ Fikadu Indrias
 
  💫 About Me:
 
-I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsive web applications with React on the frontend and Node.js, Express, NestJS and Laravel on the backend. I also work as a graphic designer and video editor, so I care about how things look as much as how they work.
+I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsive web applications with React on the frontend and Node.js, Express, NestJS and Python on the backend. I also work as a graphic designer and video editor, so I care about how things look as much as how they work.
 
 ---
 
@@ -58,7 +58,7 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Fikecodes&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
----
+
 🎯 Currently
 
 - 🔨 Building full-stack apps with React, NestJS, Node.JS, Express.JS and Supabase
