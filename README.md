@@ -66,9 +66,14 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
   <img height="180" src="https://raw.githubusercontent.com/Fikecodes/Fikecodes/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
   <img height="180" src="https://raw.githubusercontent.com/Fikecodes/Fikecodes/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages" />
 </p>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Fikecodes&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 ---
+## 🏅 Badges:
 
+<!-- my-badges start -->
+<!-- my-badges end -->
 ## 🎯 Currently
 
 - 🔨 Building full-stack apps with React, NestJS, Laravel and Supabase
