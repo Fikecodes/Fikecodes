@@ -39,16 +39,6 @@ I'm a full-stack developer based in Ethiopia 🇪🇹. I build modern, responsiv
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
-
-🚀 Featured Projects:
-
-| Project | Description | Tech |
-|---|---|---|
-| [**fikadu-portfolio**](https://github.com/Fikecodes/fikadu-portifolio) | Modern, responsive personal portfolio | React, Vite, Tailwind CSS |
-| [**school-portal**](https://github.com/Fikecodes/school-portal) | Digital student registration platform | React, JavaScript, CSS |
-| [**smart_supermarket_management_system**](https://github.com/Fikecodes/smart_supermarket_management_system) | Supermarket management system | React, Node.js, Express.js, Supabase |
-| [**elshaday-web**](https://github.com/Fikecodes/elshaday-web) | Elshaday association website | MySQL, JavaScript, TypeScript, Node.js, NestJS |
-
 ---
 📊 GitHub Stats:
 
